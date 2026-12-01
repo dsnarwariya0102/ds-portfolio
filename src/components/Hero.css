@@ -1,0 +1,327 @@
+.hero {
+  position: relative;
+  padding-top: 4.5rem;
+  padding-bottom: 5rem;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(260px, 320px);
+  gap: clamp(1.25rem, 3vw, 2.5rem);
+  align-items: center;
+}
+
+.hero-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.35rem;
+  min-width: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+
+.hero-title {
+  margin: 0;
+  width: 100%;
+  font-family: var(--font-display);
+  /* "Dharmendra" is long — keep this smaller than short-name portfolios */
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  font-weight: 800;
+  letter-spacing: -0.04em;
+  line-height: 0.95;
+}
+
+.hero-title span {
+  display: block;
+}
+
+.hero-title-outline {
+  color: transparent;
+  -webkit-text-stroke: 1.4px var(--text);
+}
+
+.hero-role {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--text-muted);
+}
+
+.hero-role > span:first-child {
+  color: var(--accent-strong);
+  font-weight: 700;
+}
+
+.hero-location {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.hero-summary {
+  max-width: 38rem;
+  margin: 0;
+  color: var(--text-muted);
+  font-size: 1.04rem;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.hero-stats {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  width: min(100%, 28rem);
+  margin-top: 0.75rem;
+  padding-top: 1.4rem;
+  border-top: 1px solid var(--border);
+}
+
+.hero-stats strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  letter-spacing: -0.04em;
+}
+
+.hero-stats span {
+  color: var(--text-muted);
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.hero-visual {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-width: 0;
+  min-height: 520px;
+  z-index: 1;
+}
+
+.phone-shell {
+  width: min(280px, 72vw);
+  padding: 0.65rem;
+  border-radius: 2.2rem;
+  background: linear-gradient(180deg, #1a1a1a, #0c0c0c);
+  box-shadow: var(--shadow);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.phone-notch {
+  width: 38%;
+  height: 0.9rem;
+  margin: 0.25rem auto 0.55rem;
+  border-radius: 999px;
+  background: #050505;
+}
+
+.phone-screen {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  min-height: 0;
+  padding: 1.1rem 1rem 1rem;
+  border-radius: 1.7rem;
+  overflow: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(168, 193, 90, 0.28), transparent 40%),
+    linear-gradient(180deg, #171a14, #0f120e);
+  color: #f5f5f0;
+}
+
+.phone-kicker {
+  margin: 0;
+  color: #a8c15a;
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.phone-screen h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 4.5vw, 1.65rem);
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+
+.phone-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.45rem;
+}
+
+.phone-metrics div {
+  padding: 0.55rem 0.3rem;
+  border-radius: 0.85rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  text-align: center;
+}
+
+.phone-metrics strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 0.95rem;
+}
+
+.phone-metrics span {
+  color: rgba(245, 245, 240, 0.55);
+  font-size: 0.6rem;
+  letter-spacing: 0.1em;
+}
+
+.phone-card {
+  margin-top: auto;
+  padding: 0.85rem 0.9rem;
+  border-radius: 0.95rem;
+  background: rgba(168, 193, 90, 0.12);
+  border: 1px solid rgba(168, 193, 90, 0.22);
+  min-width: 0;
+}
+
+.phone-card span {
+  display: block;
+  margin-bottom: 0.3rem;
+  color: #a8c15a;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.phone-card strong {
+  display: block;
+  font-family: var(--font-display);
+  font-size: clamp(0.92rem, 2.8vw, 1.05rem);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.phone-card p {
+  margin: 0.3rem 0 0;
+  color: rgba(245, 245, 240, 0.7);
+  font-size: 0.78rem;
+  line-height: 1.35;
+}
+
+.float-tag {
+  position: absolute;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--bg-elevated) 90%, transparent);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.float-tag-1 {
+  top: 10%;
+  right: -4%;
+  left: auto;
+}
+
+.float-tag-2 {
+  top: 26%;
+  right: -8%;
+}
+
+.float-tag-3 {
+  bottom: 30%;
+  right: auto;
+  left: -6%;
+}
+
+.float-tag-4 {
+  bottom: 12%;
+  right: -2%;
+}
+
+.float-tag-5 {
+  top: 46%;
+  left: auto;
+  right: 72%;
+}
+
+.hero-scroll {
+  display: flex;
+  justify-content: center;
+  margin-top: 2.5rem;
+}
+
+.hero-scroll span {
+  position: relative;
+  padding-top: 1.6rem;
+  color: var(--text-muted);
+  font-size: 0.72rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.hero-scroll span::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 1px;
+  height: 1.1rem;
+  background: var(--text-muted);
+  transform: translateX(-50%);
+}
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-copy {
+    overflow: visible;
+  }
+
+  .hero-title {
+    font-size: clamp(2.4rem, 9vw, 4rem);
+  }
+
+  .hero-visual {
+    order: -1;
+    min-height: 460px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero {
+    padding-top: 2.5rem;
+  }
+
+  .hero-actions {
+    width: 100%;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .hero-stats {
+    grid-template-columns: 1fr;
+  }
+
+  .float-tag-5 {
+    display: none;
+  }
+}

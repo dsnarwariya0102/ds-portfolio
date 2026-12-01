@@ -1,0 +1,56 @@
+.loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: var(--bg);
+}
+
+.loader-inner {
+  text-align: center;
+  min-width: min(280px, 80vw);
+}
+
+.loader-name {
+  margin: 0 0 1.2rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.loader-counter {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 0.2rem;
+  font-family: var(--font-display);
+  line-height: 0.9;
+}
+
+.loader-number {
+  font-size: clamp(4.5rem, 14vw, 7rem);
+  font-weight: 800;
+  letter-spacing: -0.05em;
+}
+
+.loader-percent {
+  margin-top: 0.55rem;
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--accent-strong);
+}
+
+.loader-track {
+  margin-top: 1.25rem;
+  height: 2px;
+  width: 100%;
+  background: var(--border);
+  overflow: hidden;
+}
+
+.loader-fill {
+  height: 100%;
+  background: var(--accent);
+}

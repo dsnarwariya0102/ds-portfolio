@@ -1,0 +1,77 @@
+.about-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2.5rem;
+}
+
+.about-card,
+.about-side {
+  padding: 1.5rem;
+}
+
+.about-card h3,
+.about-list h4 {
+  margin: 0 0 0.8rem;
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  letter-spacing: -0.02em;
+}
+
+.about-card p {
+  margin: 0;
+  color: var(--text-muted);
+}
+
+.about-side {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr 1fr 1fr;
+  gap: 1.25rem;
+  align-items: start;
+}
+
+.about-stat strong {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-family: var(--font-display);
+  font-size: 2.6rem;
+  letter-spacing: -0.05em;
+  color: var(--accent-strong);
+}
+
+.about-stat span,
+.about-meta p,
+.about-list span {
+  color: var(--text-muted);
+}
+
+.about-meta p,
+.about-list div {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin: 0 0 0.75rem;
+}
+
+.about-meta strong,
+.about-list strong {
+  color: var(--text);
+  font-size: 0.95rem;
+}
+
+@media (max-width: 960px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-side {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-side {
+    grid-template-columns: 1fr;
+  }
+}
